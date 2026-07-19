@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables
+.env
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# Operating System files
+Thumbs.db
+db.sqlite3
+.DS_Store
+
+# Application-specific directories
+logs/
+reports/
+models/*.pkl
+models/*.joblib
+models/*.json
+uploads/*
+!uploads/.gitkeep
+!reports/.gitkeep
+!models/.gitkeep
+!logs/.gitkeep
+
+# SQLite database (use PostgreSQL in production)
+energy_db.db
+*.db
+*.sqlite3
+
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit config
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large files — use DVC or cloud storage)
+data/daily_dataset.csv
